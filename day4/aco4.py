@@ -1,5 +1,3 @@
-import copy
-
 def line_to_number(line: str):
     return list(map(lambda x: 0 if x == '.' else 1, line))
 
